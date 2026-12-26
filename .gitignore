@@ -1,0 +1,11 @@
+.env
+.env.*
+*.key
+*.pem
+node_modules/
+__pycache__/
+# Material interno, nunca publicar
+interno/
+# Gerados pelos scripts
+stories/*.html
+apresentacao/apresentacao.html

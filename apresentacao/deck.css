@@ -1,0 +1,36 @@
+section{padding:112px 128px;background:#F6F8FB;color:#14233B;font-family:'Inter',Arial,sans-serif;box-sizing:border-box}
+section.escuro{background:#10233F;color:#F6F8FB}
+section.azul{background:#17509E;color:#F6F8FB}
+h1,h2,h3{font-family:'Space Grotesk',Arial,sans-serif;margin:0;line-height:1.1}
+h1{font-size:92px;font-weight:700}
+h2{font-size:72px;font-weight:700}
+h3{font-size:44px;font-weight:700}
+p,li,td{font-size:36px;line-height:1.4}
+p{margin:0}
+.lead{font-size:44px;color:#43536B;margin-top:28px;width:1664px}
+.escuro .lead,.azul .lead{color:#D3DEEE}
+.meia{width:760px}
+.foto{position:absolute;left:1040px;top:0;width:880px;height:1080px;object-fit:cover}
+.grade2{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:64px}
+.grade3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:32px;margin-top:64px}
+.cartao{background:#E6EDF6;border-radius:12px;padding:48px;box-sizing:border-box}
+.cartao h3{color:#17509E}
+.cartao .txt{margin-top:16px;color:#33445D}
+.lista{margin:44px 0 0;padding-left:36px;color:#33445D}
+.lista li{margin-bottom:24px}
+table{margin-top:56px;width:1664px;border-collapse:collapse}
+th{font-family:'Space Grotesk',Arial,sans-serif;font-size:36px;text-align:left;color:#F6F8FB;background:#17509E;padding:22px 28px}
+td{padding:26px 28px;border-bottom:2px solid #C9D6E6;color:#33445D}
+td b{color:#14233B}
+.passos{display:grid;grid-template-columns:repeat(4,1fr);gap:40px;margin-top:88px}
+.passo{border-top:6px solid #F2C230;padding-top:32px}
+.passo .num{font-family:'Space Grotesk',Arial,sans-serif;font-size:92px;font-weight:700;line-height:1;color:#F2C230}
+.passo h3{margin-top:28px}
+.passo .txt{margin-top:16px;color:#D3DEEE}
+.fala{background:#FFFFFF;border-radius:12px;padding:52px;box-sizing:border-box}
+.fala .cit{font-family:'Space Grotesk',Arial,sans-serif;font-size:44px;line-height:1.35;color:#14233B}
+.fala .quem{margin-top:36px;font-size:36px;color:#5A6A80}
+.zap{color:#F2C230;font-family:'Space Grotesk',Arial,sans-serif;font-size:72px;font-weight:700}
+.zap a{color:#F2C230;text-decoration:none}
+.cont a{color:#F6F8FB;text-decoration:none}
+.nota{margin-top:44px;color:#43536B}

@@ -5,6 +5,7 @@ const path = require('path');
 const pecas = [
   ['stories/natal.html', 'stories/Story Natal Multicard.png', 1080, 1920],
   ['stories/ano_novo.html', 'stories/Story Ano Novo Multicard.png', 1080, 1920],
+  ['stories/igreja_foto.html', 'stories/Story Igreja Foto Multicard.png', 1080, 1920],
   ['apresentacao/apresentacao.html', 'apresentacao/Apresentacao Multicard.pdf', 1920, 1080],
 ];
 (async () => {
